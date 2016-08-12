@@ -1,3 +1,5 @@
+[<Home](https://github.com/davidwest/TreeCollections/wiki)
+
 ##SerialTreeNode
 
 Let’s start with the **SerialTreeNode** class.  This class is good for expressing hierarchical structures in the simplest form possible, most notably those that can be created in a fluent manner with code. As we’ll see below, a **SerialTreeNode** tree can be created in a single, nested constructor. As the name suggests, it can be easily serialized / de-serialized and may be an ideal candidate for the basis of a data model in a non-relational data store and configuration scenarios. Later on we’ll see how trees of this type can easily be mapped to trees with more advanced capabilities.
