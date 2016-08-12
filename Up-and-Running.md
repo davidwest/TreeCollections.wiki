@@ -70,7 +70,7 @@ Note the similarity to standard LINQ operators in several of the examples.  This
 ###Serialization/De-serialization
 Trees made using the **SerialTreeNode** class can be easily serialized and de-serialized.
 
-For example, JSON conversions are straightforward using the popular Newtonsoft JSON library:
+For example, JSON conversions are straightforward using the popular [Newtonsoft JSON library](http://www.newtonsoft.com/json):
 ```
 string json = JsonConvert.SerializeObject(root);
 CategoryDataNode deserialized JsonConvert.DeserializeObject<CategoryDataNode>(json);
