@@ -78,3 +78,5 @@ CategoryDataNode deserialized JsonConvert.DeserializeObject<CategoryDataNode>(js
             
 ###Summary
 The **SerialTreeNode** class is a great choice for simple, data-centric trees where only basic query operations are needed.
+
+[Entity Trees >](https://github.com/davidwest/TreeCollections/wiki/Entity-Trees)
