@@ -1,1 +1,2 @@
-[Get Nuget Package](https://www.nuget.org/packages/TreeCollections/)
+[Up & Running](https://github.com/davidwest/TreeCollections/wiki/Up-and-Running)
+[Entity Trees](https://github.com/davidwest/TreeCollections/wiki/Entity-Trees)
