@@ -15,9 +15,21 @@ Given a type `TNode` where `TNode` inherits from **EntityTreeNode**, note this f
 
 ```TNode : IEnumerable<TNode>```
 
-That is, `TNode` exposes an enumerator (of `TNode`) and thus is fully LINQ compatible.
+That is, a single `TNode` object exposes an enumerator (of `TNode`) and thus is fully LINQ compatible.
 
 The default enumerator is a pre-order (depth-first) iterator, but more advanced capabilities are possible.
+
+Given a variable `root` of type`TNode`, consider the following:
+
+```IEnumerable<TNode> all = root.Select(n => n);```
+
+Here, we create a sequence that contains the root itself and all its descendants in depth-first order.
+
+Another example:
+
+```IEnumerable<TNode> sNodes = root.Where(n => n.Item.Name.StartsWith("S"));```
+
+Here, we create a sequence of all nodes from the root whose core entity name starts with "S".
 
 ### Referential Integrity
 
