@@ -1,4 +1,4 @@
-##TreeCollections Documentation
+##TreeCollections Tutorial
 
 This is a work in progress...
 
