@@ -37,7 +37,7 @@ Let's examine the type parameters. Note the similarity between this type signatu
 
 Now a brief explanation about the constructor parameters.
 
-The constructor we used above is one of two possible constructors.  The alternate constructor uses the `IEntityDefinition<TId, TItem>` interface which we'll discuss in the next section.  For now, we're choosing this constructor for simplicity.
+The constructor we used above is one of two possible constructors.  The alternate constructor uses the `IEntityDefinition<TId, TItem>` interface which we'll discuss in a later section.  For now, we're choosing this constructor for simplicity.
 
 - The first parameter is a selector function; it tells the node how to get the id of a `Category` object.  
 - The second parameter is the root `Category` object.
