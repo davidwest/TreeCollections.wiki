@@ -34,8 +34,9 @@ Another example:
 Here, we create a sequence of all nodes from the root whose core entity name starts with "S".
 
 ### Referential Integrity
-It is often important that we can ensure uniqueness of nodes in a tree and particularly that no cycles exist.  Also, it is a common requirement that no 2 siblings in a hierarchy have the same name. Enforcement of these rules are configurable in the **EntityTreeNode** class.
+It is often important that we can ensure uniqueness of nodes in a tree and particularly that no cycles exist.  Also, it is a common requirement that no 2 siblings in a hierarchy have the same name. Enforcement of these rules are configurable in all **EntityTreeNode** classes.
 
+[A First Entity Tree Example >](https://github.com/davidwest/TreeCollections/wiki/A-First-Entity-Tree-Example)
 
 
 
