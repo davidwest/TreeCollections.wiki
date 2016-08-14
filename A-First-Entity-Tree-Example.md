@@ -7,13 +7,13 @@ First, let's define a core entity type:
 ```
 public class Category
 {
-    public Category(int id, string name)
+    public Category(int categoryId, string name)
     {
-        Id = id;
+        CategoryId = categoryId;
         Name = name;
     }
          
-    public int Id {get;}
+    public int CategoryId {get;}
     public string Name {get;}
 }
 ```
@@ -27,7 +27,7 @@ var rootItem = new Category(dataRoot.Id, dataRoot.Name);
 Next, we create our root target node: 
 
 ```
-var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.Id, rootItem);
+var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId, rootItem);
 ```
 
 Let's examine the type parameters. Note the similarity between this type signature and the .NET `Dictionary<TKey, TValue>` signature.
