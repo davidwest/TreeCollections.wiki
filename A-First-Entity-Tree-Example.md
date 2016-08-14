@@ -1,4 +1,6 @@
-Let's jump right into creating an entity tree.  Our example will use the default **`ReadOnlyEntityTreeNode<TId, TItem>`** class. To populate this tree, we'll use our previously-defined "data" tree which is composed of `CategoryDataNode` objects as the source.
+[< Entity Trees](https://github.com/davidwest/TreeCollections/wiki/Entity-Trees)
+
+Let's jump right into creating an entity tree.  Our example will use the default **`ReadOnlyEntityTreeNode<TId, TItem>`** class. To populate this tree, we'll use our previously-defined "data" tree as the source. Recall, this is composed of our custom `CategoryDataNode` objects.
 
 First, let's define a core entity type:
 
@@ -35,7 +37,7 @@ Let's examine the type parameters. Note the similarity between this type signatu
 
 Now a brief explanation about the constructor parameters.
 
-The constructor we used above is one of two possible constructors.  The other constructor uses the `IEntityDefinition<TId, TItem>` interface which we'll discuss in the next section.  For now, we're choosing this constructor for simplicity.
+The constructor we used above is one of two possible constructors.  The alternate constructor uses the `IEntityDefinition<TId, TItem>` interface which we'll discuss in the next section.  For now, we're choosing this constructor for simplicity.
 
 - The first parameter is a selector function; it tells the node how to get the id of a `Category` object.  
 - The second parameter is the root `Category` object.
