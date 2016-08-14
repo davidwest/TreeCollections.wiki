@@ -24,7 +24,7 @@ Assuming the variable `dataRoot` holds our `CategoryDataNode` source root, let's
 var rootItem = new Category(dataRoot.Id, dataRoot.Name);
 ```
 
-Next, we create our root target node: 
+Next, we create our target root node: 
 
 ```
 var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId, rootItem);
