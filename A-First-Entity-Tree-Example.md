@@ -37,7 +37,7 @@ Note the similarity between this type signature and the .NET `Dictionary<TKey, T
 
 Now a brief explanation about the constructor parameters.
 
-NOTE: the constructor we used above is one of two possible constructors.  The other constructor uses the `EntityDefinition` class which we'll discuss in the next section.  For now, we're choosing this constructor for simplicity.
+NOTE: the constructor we used above is one of two possible constructors.  The other constructor uses the `IEntityDefinition<TId, TItem>` interface which we'll discuss in the next section.  For now, we're choosing this constructor for simplicity.
 
 - The first parameter is a selector function; it tells the node how to get the id of a `Category` object.  
 - The second parameter is the root `Category` object.
