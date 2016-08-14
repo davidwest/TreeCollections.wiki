@@ -1,4 +1,4 @@
-Let's jump right into an example using the default **`ReadOnlyTreeNode<TId, TItem>`** class. To populate this tree, we'll use our previously-defined "data" tree which is composed of `CategoryDataNode` objects as the source.
+Let's jump right into creating an entity tree.  Our example will use the default **`ReadOnlyEntityTreeNode<TId, TItem>`** class. To populate this tree, we'll use our previously-defined "data" tree which is composed of `CategoryDataNode` objects as the source.
 
 First, let's define a core entity type:
 
@@ -22,18 +22,16 @@ Assuming the variable `dataRoot` holds our `CategoryDataNode` source root, let's
 var rootItem = new Category(dataRoot.Id, dataRoot.Name);
 ```
 
-Next, we create our root node of the desired type: 
+Next, we create our root target node: 
 
 ```
-var root = new ReadOnlyTreeNode<int, Category>(c => c.Id, rootItem);
+var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.Id, rootItem);
 ```
 
-Let's examine the type parameters first.
+Let's examine the type parameters. Note the similarity between this type signature and the .NET `Dictionary<TKey, TValue>` signature.
 
 - The first type parameter indicates that our entity has an id of type `int`. 
 - The second type parameter indicates that our core entity type is `Category`.  
-
-Note the similarity between this type signature and the .NET `Dictionary<TKey, TValue>` signature.
 
 Now a brief explanation about the constructor parameters.
 
@@ -48,11 +46,14 @@ So far, we have the desired root type.  Now let's build the rest of the tree:
 root.Build(dataRoot, dataNode => new Category(dataNode.Id, dataNode.Name);
 ```
 
-The `Build` method allows us to declaratively populate our tree once the root has been established.  This is only one of several useful overloads, each which make it easy to populate a tree from a variety of sources.  More on this later.
+The `Build` method allows us to declaratively populate our tree once the root has been established.  This is only one of several useful overloads, each which makes it easy to populate a tree from a variety of sources.  More on this later.
+
+The parameters are as follows:
 
 - The first parameter is the source (data) root.  
-- The second parameter instructs the builder how to map a `CategoryDataNode` to a `Category` object.
+- The second parameter is a mapping function that instructs the builder how to convert a `CategoryDataNode` to a `Category` object.
 
+Now our tree is completely built.  Note that because this is a read-only tree, we can no longer invoke `Build` on the root or any of its descendants; doing so would cause an `InvalidOperationException` to be thrown.
 
 
 
