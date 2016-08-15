@@ -6,4 +6,4 @@
 
 [Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Your-First-Entity-Tree)
 
-[Basic Queries](#)
+[Basic Querying](https://github.com/davidwest/TreeCollections/wiki/Basic-Querying)
