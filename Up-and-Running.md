@@ -2,7 +2,7 @@
 
 ##SerialTreeNode
 
-Let’s start with the **SerialTreeNode** class.  This class is good for expressing hierarchical structures in the simplest form possible, most notably those that can be created in a fluent manner with code. As we’ll see below, a **SerialTreeNode** tree can be created in a single, nested constructor. As the name suggests, it can be easily serialized / de-serialized and may be an ideal candidate for the basis of a data model in a non-relational data store and configuration scenarios. Later on we’ll see how trees of this type can easily be mapped to trees with more advanced capabilities.
+Let’s start with the **SerialTreeNode** class.  This class is good for expressing hierarchical structures in the simplest form possible, most notably those that can be created in a fluent manner with code. As we’ll see below, a **SerialTreeNode** tree can be created in a single, nested constructor. As the name suggests, it can be easily serialized / de-serialized and may be an ideal candidate for the basis of a data model in a non-relational data store and configuration scenarios. Later on we’ll see how trees of this type can easily be mapped to trees with more interesting capabilities.
 
 **SerialTreeNode** is an abstract class, so we must first create a concrete implementation. In the example that follows, note the recursive type parameter.
 ```
@@ -81,4 +81,4 @@ CategoryDataNode deserialized JsonConvert.DeserializeObject<CategoryDataNode>(js
 ###Summary
 The **SerialTreeNode** class is a great choice for simple, data-centric trees where only basic query operations are needed.
 
-[Entity Trees >](https://github.com/davidwest/TreeCollections/wiki/Entity-Trees)
+[Entity Tree Overview >](https://github.com/davidwest/TreeCollections/wiki/Entity-Tree-Overview)
