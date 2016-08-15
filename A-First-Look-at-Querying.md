@@ -67,5 +67,22 @@ Alternate enumerators will be introduced in a later section.
 
 The following code snippets illustrate various useful queries we can make:
 
-`var sibling` 
+```
+var places = root.First(n => n.Item.Name == "Places");
+
+var parent = places.Parent;
+var children = places.Children;
+
+var siblings = places.SelectSiblings();
+
+var siblingsBefore = places.SelectSiblingsBefore();
+
+var siblingsAfter = places.SelectSiblingsAfter();
+
+var pathUpward = places.SelectPathUpward();
+var pathDownward = places.SelectPathDownward();
+
+var ancestorsUpward = places.SelectAncestorsUpward();
+var ancestorsDownward = places.SelectAncestorsDownward();
+``` 
 
