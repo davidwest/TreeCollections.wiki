@@ -19,6 +19,6 @@ var mathNode = root[7][19];    // 2 distinct searches as before (not very practi
 var mathNode = root[19];       // only 1 search
 ```
 
-### LINQ Operations
+### General LINQ Operations
 
-As stated in the section [Entity Trees](), we can invoke any LINQ operation on any node in the tree to return an enumerable sequence of nodes. Subsequently there's no limit to the expressions we can create
+As demonstrated earlier in our [overview of entity trees](https://github.com/davidwest/TreeCollections/wiki/Entity-Trees), we can invoke any LINQ operation on any node in the tree to return an enumerable sequence of nodes. By default, the enumerator will begin with the given node and include descendant nodes in depth-first traversal order.  Subsequently there's no limit to the query expressions we can create using LINQ.
