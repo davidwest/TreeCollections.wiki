@@ -1,4 +1,4 @@
-[< A First Entity Tree](#)
+[< Creating Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Creating-Your-First-Entity-Tree)
 
 Continuing with our first entity tree (built with nodes of concrete type `ReadonlyEntityTreeNode<int, Category>`), let's take a look at the most common queries we can perform.
 
@@ -43,7 +43,7 @@ Example:
 ```
 var allIds = root.Select(node => node.Id);
 ```
-Alternate enumerators will be introduced in the next section.
+Alternate enumerators will be introduced in a later section.
 
 ### Hierarchical Properties and Built-In Queries
 
@@ -78,4 +78,4 @@ bool isAncestor = current.IsAncestorOf(root[15]);
 bool isSibling = current.IsSiblingOf(root[12]);
 ``` 
 
-[Pre-Filtering Enumeration >](#)
+[Entity Definitions >](#)
