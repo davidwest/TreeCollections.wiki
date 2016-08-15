@@ -74,6 +74,8 @@ var parent = places.Parent;
 var children = places.Children;
 
 var siblings = places.SelectSiblings();
+var descendants = places.SelectDescendants();
+var leaves = root.SelectLeaves();
 
 var siblingsBefore = places.SelectSiblingsBefore();
 
@@ -84,5 +86,11 @@ var pathDownward = places.SelectPathDownward();
 
 var ancestorsUpward = places.SelectAncestorsUpward();
 var ancestorsDownward = places.SelectAncestorsDownward();
+
+bool isRoot = places.IsRoot;
+bool isLeaf = places.IsLeaf;
+
+bool isDescendant = places.IsDescendant(root[22]);
+bool isAncestor = places.IsAncestor(root[15]);
 ``` 
 
