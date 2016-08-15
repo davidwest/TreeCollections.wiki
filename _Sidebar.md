@@ -2,6 +2,8 @@
 
 [Up & Running](https://github.com/davidwest/TreeCollections/wiki/Up-and-Running)
 
-[Entity Trees](https://github.com/davidwest/TreeCollections/wiki/Entity-Trees)
+[Entity Tree Overview](https://github.com/davidwest/TreeCollections/wiki/Entity-Tree-Overview)
 
-[A First Entity Tree Example](https://github.com/davidwest/TreeCollections/wiki/A-First-Entity-Tree-Example)
+[Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Your-First-Entity-Tree)
+
+[Basic Queries](#)
