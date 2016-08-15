@@ -90,7 +90,7 @@ var ancestorsDownward = places.SelectAncestorsDownward();
 bool isRoot = places.IsRoot;
 bool isLeaf = places.IsLeaf;
 var level = places.Level;  // note: root is level 0
-var depth = root.Depth;
+var depth = root.Depth;    // i.e. max level of the tree
 
 bool isDescendant = places.IsDescendantOf(root[22]);
 bool isAncestor = places.IsAncestorOf(root[15]);
