@@ -42,7 +42,7 @@ The constructor we used above is one of two possible constructors.  The alternat
 - The first parameter is a selector function; it tells the node how to get the id of a `Category` object.  
 - The second parameter is the root `Category` object.
 
-So far, we have the desired root type.  Now let's build the rest of the tree:
+So far, we have the root object of the desired type.  Now let's build the rest of the tree:
 
 ```
 root.Build(dataRoot, dataNode => new Category(dataNode.Id, dataNode.Name);
@@ -55,7 +55,7 @@ The parameters are as follows:
 - The first parameter is the source (data) root.  
 - The second parameter is a mapping function that instructs the builder how to convert a `CategoryDataNode` to a `Category` object.
 
-Now our tree is completely built.  Note that because this is a read-only tree, we can no longer invoke `Build` on the root or any of its descendants; doing so would cause an `InvalidOperationException` to be thrown.
+Now our tree is completely built.  Note that because this is a read-only tree, we can no longer invoke `Build` on the root or any of its descendants; doing so would cause an exception.
 
 
 
