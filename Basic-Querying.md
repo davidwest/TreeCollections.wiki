@@ -56,7 +56,7 @@ var parent = current.Parent;
 var children = current.Children;
 
 var descendants = current.SelectDescendants();
-var leaves = root.SelectLeaves();
+var leaves = current.SelectLeaves();
 
 var siblings = current.SelectSiblings();
 var siblingsBefore = current.SelectSiblingsBefore();
