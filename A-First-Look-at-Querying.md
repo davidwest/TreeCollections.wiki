@@ -89,8 +89,11 @@ var ancestorsDownward = places.SelectAncestorsDownward();
 
 bool isRoot = places.IsRoot;
 bool isLeaf = places.IsLeaf;
+var level = places.Level;  // note: root is level 0
+var depth = root.Depth;
 
-bool isDescendant = places.IsDescendant(root[22]);
-bool isAncestor = places.IsAncestor(root[15]);
+bool isDescendant = places.IsDescendantOf(root[22]);
+bool isAncestor = places.IsAncestorOf(root[15]);
+bool isSibling = places.IsSiblingOf(root[12]);
 ``` 
 
