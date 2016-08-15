@@ -9,7 +9,7 @@ The ability to distinguish between read-only trees and those that can be modifie
 An **EntityTreeNode** *contains* an inner entity object which is exposed through the `Item` property.  This allows the core entity class to be designed independently of the container node class (and thus independent of the TreeCollections library); no inheritance is required. This promotes a clean separation of concerns between an entity's core properties/behaviors and its hierarchical aspects.
 
 ### Class Extensibility
-It is possible - and highly encouraged - to create your own custom **EntityTreeNode** class derivations, if for no other reason than to avoid passing around objects with multiple type parameters.  Beyond this, there are many `protected` methods that can be overridden to modify behavior and enforce business constraints.
+It is possible - and highly encouraged - to create your own custom **EntityTreeNode** class derivations, if for no other reason than to avoid passing around objects with multiple type parameters.  Beyond this, there are a handful of `protected virtual` methods that can be overridden to modify behavior and enforce business constraints.
 
 ### Intuitive Querying
 Given a type `TNode` where `TNode` inherits from **EntityTreeNode**, note this fundamental relationship:
