@@ -67,5 +67,5 @@ Alternate enumerators will be introduced in a later section.
 
 The following code snippets illustrate various useful queries we can make:
 
-`var` 
+`var sibling` 
 
