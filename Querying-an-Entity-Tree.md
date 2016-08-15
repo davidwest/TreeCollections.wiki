@@ -2,12 +2,23 @@
 
 If we want to get a single node with a known entity id, use the indexer operator like this:
 ```
-var mathNode = root[19];    
+var thingsNode = root[7];    
 ```
 
-Here, we're starting from the root and searching for the first (and ostensibly only) node whose entity id == 19.
+Here, we're starting from the root and searching downward for the first (and ostensibly only) node whose entity id is 7. Next, if we did the following:
 
-Note two things:
-1) There is an Id property of the tree node that exposes the underlying entity id. Thus: 
-`mathNode.Item.CategoryId == mathNode.Id`
-2) 
+```
+var mathNode = thingsNode[19]
+```
+
+the search would commence from `thingsNode` downward until it found the node whose entity id is 19.
+
+Note that the following alternatives would achieve the same result:
+```
+var mathNode = root[7][19];    // 2 distinct searches as before (not very practical)
+var mathNode = root[19];       // only 1 search
+```
+
+### LINQ Operations
+
+As stated in the section [Entity Trees](), we can invoke any LINQ operation on any node in the tree to return an enumerable sequence of nodes. Subsequently there's no limit to the expressions we can create
