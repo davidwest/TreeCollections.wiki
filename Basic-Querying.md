@@ -1,0 +1,81 @@
+[< A First Entity Tree](#)
+
+Continuing with our first entity tree (built with nodes of concrete type `ReadonlyEntityTreeNode<int, Category>`), let's take a look at the most common queries we can perform.
+
+All examples below assume the variable `root` holds our root node.
+
+### Find a Single Node By Id
+
+If we want to get a single node with a known entity id (in this case, a `CategoryId` of 7), use the indexer operator like this:
+```
+var thingsNode = root[7];    
+```
+
+Here, we're starting from the root and searching downward for the first (and ostensibly only) node whose entity id is 7. 
+
+If no node satisfies this condition, a `null` is returned; 
+
+### The `Item` and `Id` Property
+On any **EntityTreeNode** object, the core entity object can be accessed through the `Item` property.
+
+For example:
+
+```
+var mathName = root[19].Item.Name;     // "Math";
+var mathId = root[19].Item.CategoryId; // 19
+```
+
+The **EntityTreeNode** class has the shortcut property `Id` to make the second example above even simpler:
+
+```
+var mathId = root[19].Id;   // 19
+```
+
+This is made possible by the fact that the tree knows (thanks to our root node constructor) that `Category.CategoryId` represents our core entity id.  
+
+
+### General LINQ Operations
+
+As demonstrated earlier in the [overview of entity trees](https://github.com/davidwest/TreeCollections/wiki/Entity-Trees), we can invoke any LINQ operation on any node in the tree to return an enumerable sequence of nodes. By default, the enumerator will begin with the given node and continue with descendant nodes in depth-first traversal order.  Subsequently, there's no limit to the query expressions we can create using LINQ.
+
+Example:
+
+```
+var allIds = root.Select(node => node.Id);
+```
+Alternate enumerators will be introduced in the next section.
+
+### Hierarchical Properties and Built-In Queries
+
+The following code snippets illustrate various properties and some useful pre-defined queries:
+
+```
+var current = root.First(n => n.Item.Name == "Places");
+
+var parent = current.Parent;
+var children = current.Children;
+
+var descendants = current.SelectDescendants();
+var leaves = root.SelectLeaves();
+
+var siblings = current.SelectSiblings();
+var siblingsBefore = current.SelectSiblingsBefore();
+var siblingsAfter = current.SelectSiblingsAfter();
+
+var pathUpward = current.SelectPathUpward();       // all nodes from self to root
+var pathDownward = current.SelectPathDownward();   // all nodes from root to self
+
+var ancestorsUpward = current.SelectAncestorsUpward();
+var ancestorsDownward = current.SelectAncestorsDownward();
+
+bool isRoot = current.IsRoot;
+bool isLeaf = current.IsLeaf;
+var level = current.Level;  // note: root is level 0
+var depth = root.Depth;    // i.e. max level of the tree
+
+bool isDescendant = current.IsDescendantOf(root[22]);
+bool isAncestor = current.IsAncestorOf(root[15]);
+bool isSibling = current.IsSiblingOf(root[12]);
+``` 
+
+[Pre-Filtering Enumeration >](#)
