@@ -1,4 +1,4 @@
-Continuing with our first entity tree (composed of concrete type `ReadonlyEntityTreeNode<int, Category>`) which was sourced from a `CategoryDataNode` tree, let's take a look at the most common queries we can perform.
+Continuing with our first entity tree (composed of concrete type `ReadonlyEntityTreeNode<int, Category>`) which was sourced from our `CategoryDataNode` tree, let's take a look at the most common queries we can perform.
 
 All examples below assume the variable `root` holds our root node.
 
@@ -73,12 +73,11 @@ var places = root.First(n => n.Item.Name == "Places");
 var parent = places.Parent;
 var children = places.Children;
 
-var siblings = places.SelectSiblings();
 var descendants = places.SelectDescendants();
 var leaves = root.SelectLeaves();
 
+var siblings = places.SelectSiblings();
 var siblingsBefore = places.SelectSiblingsBefore();
-
 var siblingsAfter = places.SelectSiblingsAfter();
 
 var pathUpward = places.SelectPathUpward();       // from self to root
