@@ -36,7 +36,7 @@ This is made possible by the fact that the tree knows (thanks to our root node c
 
 ### General LINQ Operations
 
-As demonstrated earlier in the [overview of entity trees](https://github.com/davidwest/TreeCollections/wiki/Entity-Trees), we can invoke any LINQ operation on any node in the tree to return an enumerable sequence of nodes. By default, the enumerator will begin with the given node and continue with descendant nodes in depth-first traversal order.  Subsequently, there's no limit to the query expressions we can create using LINQ.
+As demonstrated earlier in the [overview of entity trees](https://github.com/davidwest/TreeCollections/wiki/Entity-Trees), we can invoke any LINQ operation directly on a single node in the tree to return an enumerable sequence of nodes. By default, the enumerator will begin with the given node and continue with descendant nodes in depth-first traversal order.  Subsequently, there's no limit to the query expressions we can create using LINQ.
 
 Example:
 
