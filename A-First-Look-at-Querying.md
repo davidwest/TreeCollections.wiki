@@ -81,8 +81,8 @@ var siblingsBefore = places.SelectSiblingsBefore();
 
 var siblingsAfter = places.SelectSiblingsAfter();
 
-var pathUpward = places.SelectPathUpward();
-var pathDownward = places.SelectPathDownward();
+var pathUpward = places.SelectPathUpward();       // from self to root
+var pathDownward = places.SelectPathDownward();   // from root to self
 
 var ancestorsUpward = places.SelectAncestorsUpward();
 var ancestorsDownward = places.SelectAncestorsDownward();
