@@ -63,10 +63,12 @@ The following code snippets illustrate **SerialTreeNode** operations:
 
 ```root.ForEach((n,i) => Console.WriteLine($"{n.Name} level: {i}"));"```
 
-```IEnumerable<CategoryDataNode> things = 
-       root
-       .FirstOrDefault(n => n.Name == "Things")
-       .SelectAll();```
+```
+IEnumerable<CategoryDataNode> things =  
+    root
+    .FirstOrDefault(n => n.Name == "Things")
+    .SelectAll();
+```
 
 ```
 // formatted output
