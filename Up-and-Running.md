@@ -65,7 +65,10 @@ The following code snippets illustrate **SerialTreeNode** operations:
 
 `IEnumerable<CategoryDataNode> things = root.FirstOrDefault(n => n.Name == "Things").SelectAll();`
 
-`Console.WriteLine(tree.ToString(n => $"{n.CategoryId} {n.Name}"));`
+```
+// formatted output
+Console.WriteLine(tree.ToString(n => $"{n.CategoryId} {n.Name}"));
+```
 
 Note the similarity to standard LINQ operators in several of the examples.  This is just coincidental; **SerialTreeNode** does not expose an enumerator. However, all other node types in the TreeCollections library do expose an enumerator and are fully LINQ-capable.
 
@@ -79,6 +82,6 @@ CategoryDataNode deserialized JsonConvert.DeserializeObject<CategoryDataNode>(js
 ```
             
 ###Summary
-The **SerialTreeNode** class is a great choice for simple, data-centric trees where only basic query operations are needed.
+The **SerialTreeNode** class is a great choice for simple, data-centric hierarchies where only basic query operations are needed.
 
 [Entity Tree Overview >](https://github.com/davidwest/TreeCollections/wiki/Entity-Tree-Overview)
