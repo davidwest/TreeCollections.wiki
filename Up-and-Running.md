@@ -2,7 +2,7 @@
 
 ##SerialTreeNode
 
-Let’s start with the **SerialTreeNode** class.  This class is good for expressing hierarchical structures in the simplest form possible, most notably those that can be created in a fluent manner with code. As we’ll see below, a **SerialTreeNode** tree can be created in a single, nested constructor. As the name suggests, it can be easily serialized / de-serialized and may be an ideal candidate for the basis of a data model in a non-relational data store and configuration scenarios. Later on we’ll see how trees of this type can easily be mapped to trees with more interesting capabilities.
+Let’s start with the **SerialTreeNode** class.  This class is good for expressing hierarchical structures in the simplest form possible, most notably those that can be created in a fluent manner with code. As we’ll see below, a **SerialTreeNode** tree can be created in a single, nested constructor. As the name suggests, it can be easily serialized/de-serialized and may be an ideal candidate for the basis of a data model in a non-relational data store and configuration scenarios. Later on we’ll see how trees of this type can easily be mapped to trees with more interesting capabilities.
 
 **SerialTreeNode** is an abstract class, so we must first create a concrete implementation. In the example that follows, note the recursive type parameter.
 ```
@@ -55,15 +55,18 @@ var root =
 ```			
 The following code snippets illustrate **SerialTreeNode** operations:
 
-`IEnumerable<CategoryDataNode> allNodes = root.SelectAll();`
+```IEnumerable<CategoryDataNode> allNodes = root.SelectAll();```
 
-`IEnumerable<CategoryDataNode> sCategories = root.Where(n => n.Name.StartsWith("S"));`
+```IEnumerable<CategoryDataNode> sCategories = root.Where(n => n.Name.StartsWith("S"));```
 
-`CategoryDataNode thingsRoot = root.FirstOrDefault(n => n.Name == "Things");`
+```CategoryDataNode thingsRoot = root.FirstOrDefault(n => n.Name == "Things");```
 
-`root.ForEach((n,i) => Console.WriteLine($"{n.Name} level: {i}"));"`
+```root.ForEach((n,i) => Console.WriteLine($"{n.Name} level: {i}"));"```
 
-`IEnumerable<CategoryDataNode> things = root.FirstOrDefault(n => n.Name == "Things").SelectAll();`
+```IEnumerable<CategoryDataNode> things = 
+       root
+       .FirstOrDefault(n => n.Name == "Things")
+       .SelectAll();```
 
 ```
 // formatted output
