@@ -63,9 +63,9 @@ var allIds = root.Select(node => node.Id);
 ```
 Alternate enumerators will be introduced in a later section.
 
-### Special Hierarchical Queries
+### Hierarchical Properties and Built-In Queries
 
-The following code snippets illustrate various useful queries we can make:
+The following code snippets illustrate various properties and some pre-defined useful queries:
 
 ```
 var places = root.First(n => n.Item.Name == "Places");
