@@ -1,4 +1,4 @@
-Continuing with our first entity tree (of concrete type `ReadonlyEntityTreeNode<int, Category>`) which was sourced from a `CategoryDataNode` tree, let's take a look at the most common queries we can perform.
+Continuing with our first entity tree (composed of concrete type `ReadonlyEntityTreeNode<int, Category>`) which was sourced from a `CategoryDataNode` tree, let's take a look at the most common queries we can perform.
 
 All examples below assume the variable `root` holds our root node.
 
@@ -51,17 +51,19 @@ var mathId = root[19].Id;   // 19
 
 This is made possible by the fact that the tree knows (thanks to our root node constructor) that `Category.CategoryId` represents our entity id.  
 
-Example:
-
-```
-var allIds = root.Select(node => node.Id);
-```
 
 ### General LINQ Operations
 
 As demonstrated earlier in the [overview of entity trees](https://github.com/davidwest/TreeCollections/wiki/Entity-Trees), we can invoke any LINQ operation on any node in the tree to return an enumerable sequence of nodes. By default, the enumerator will begin with the given node and continue with descendant nodes in depth-first traversal order.  Subsequently there's no limit to the query expressions we can create using LINQ.
 
-### Other Hierarchical Queries
+Example:
+
+```
+var allIds = root.Select(node => node.Id);
+```
+Alternate enumerators will be introduced in a later section.
+
+### Special Hierarchical Queries
 
 The following code snippets illustrate various useful queries we can make:
 
