@@ -15,7 +15,7 @@ Here, we're starting from the root and searching downward for the first (and ost
 
 If no node satisfies this condition, a `null` is returned; 
 
-### The `Item` and `Id` Property
+### The `Item` and `Id` Properties
 On any **EntityTreeNode** object, the core entity object can be accessed through the `Item` property.
 
 For example:
