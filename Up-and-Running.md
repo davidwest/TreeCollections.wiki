@@ -73,7 +73,7 @@ The following code snippets illustrate **SerialTreeNode** operations:
 Console.WriteLine(tree.ToString(n => $"{n.CategoryId} {n.Name}"));
 ```
 
-Note the similarity to standard LINQ operators in several of the examples.  This is just coincidental; **SerialTreeNode** does not expose an enumerator. However, all other node types in the TreeCollections library do expose an enumerator and are fully LINQ-capable.
+Note the similarity to standard LINQ operators in several of the examples.  This is just coincidental; **SerialTreeNode** does not actually expose an enumerator. However, all other node types in the TreeCollections library do expose an enumerator and are fully LINQ-capable.
 
 ###Serialization/De-serialization
 Trees made using the **SerialTreeNode** class can be easily serialized and de-serialized.
