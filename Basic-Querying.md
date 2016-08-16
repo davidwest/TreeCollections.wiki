@@ -70,8 +70,8 @@ var ancestorsDownward = current.SelectAncestorsDownward();
 
 bool isRoot = current.IsRoot;
 bool isLeaf = current.IsLeaf;
-var level = current.Level;  // note: root is level 0
-var depth = root.Depth;    // i.e. max level of the tree
+int level = current.Level;  // note: root is level 0
+int depth = root.Depth;    // i.e. max level of the tree
 
 bool isDescendant = current.IsDescendantOf(root[22]);
 bool isAncestor = current.IsAncestorOf(root[15]);
