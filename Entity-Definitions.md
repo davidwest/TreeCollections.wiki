@@ -5,4 +5,4 @@ If you recall from the section [Creating Your First Entity Tree](#), we construc
 var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId, rootItem);
 ```
 
-The first parameter of the `ReadOnlyEntityTreeNode<TId, TItem>` constructor used here is a function specifying how to get the entity id from core entity object.  This is one of two constructors we can use.
+The first parameter of the `ReadOnlyEntityTreeNode<TId, TItem>` constructor used here is a function specifying how to access the entity id from core entity object.  Internally, this constructor is actually creating an object that implements IEntityDefinition<Category, int>.
