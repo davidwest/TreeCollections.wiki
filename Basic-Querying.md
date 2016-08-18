@@ -78,4 +78,4 @@ bool isAncestor = current.IsAncestorOf(root[15]);
 bool isSibling = current.IsSiblingOf(root[12]);
 ``` 
 
-[Entity Definitions >](#)
+[Entity Definitions >](https://github.com/davidwest/TreeCollections/wiki/Entity-Definitions)
