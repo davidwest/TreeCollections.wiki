@@ -9,3 +9,5 @@ This is a work in progress...
 [Creating Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Creating-Your-First-Entity-Tree)
 
 [Basic Querying](https://github.com/davidwest/TreeCollections/wiki/Basic-Querying)
+
+[Entity Definitions](https://github.com/davidwest/TreeCollections/wiki/Entity-Definitions)
