@@ -18,11 +18,17 @@ public interface IEntityDefinition<TId, in TItem>
 }
 ```
 
-An object that implements this interface provides essential meta information about the core entity. It is used by the tree and is the backbone of the tree's referential integrity capabilities.
+An object that implements this interface provides essential meta information about the core entity. This information is used by the tree and is the backbone of the tree's referential integrity capabilities.
 
 >A future version of TreeCollections may allow core entity types to be decorated with custom attributes which could supply this meta info.  However, it was a primary design decision to *not* require core entity objects (or the assembly that contains them) to depend on artifacts of the TreeCollections library. Hence, the use of an interface to keep responsibilities well-focused.
 
-When the tree node constructor creates an object of this type, it transforms the provided id access function (in this case `c => c.CategoryId`) into the `GetId(Category item)` method of the entity definition object. 
+So the tree node constructor we've seen so far creates an object of this type behind the scenes. It transforms the provided id access function (in this case `c => c.CategoryId`) into the `GetId(Category item)` method of the entity definition object. Beyond that, the other two properties, `IdEqualityComparer` and `AliasEqualityComparer` are set to the default equality comparers for types `TId` and `TItem` respectively.
+
+As it turns out, there is a built-in `EntityDefinition<TId, TItem>` concrete class that implements this interface.  So another way we could have constructed the root node is as follows:
+
+```
+var def = new EntityDefinition<int, Category>(c => c.CategoryId, EqualityComparer
+```
 
 Naturally, the property `IdEqualityComparer` provides an `IEqualityComparer<TId>` so the host tree knows how to compare entity ids.  In most cases, an entity id will be a primitive type so the default equality comparer of that type will suffice. However, if the id is a string, an explicit comparer may be required; if the id is a `class` or custom `struct` type, an explicit comparer is required.  This is true even if the core entity implements the `Equals` method because internal comparisons during tree operations always use the comparer specified by the `IEntityDefinition<TItem, TId>` object.
 
