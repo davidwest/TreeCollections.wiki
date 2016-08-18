@@ -27,8 +27,14 @@ So the tree node constructor we've seen so far creates an object of this type be
 As it turns out, there is a built-in `EntityDefinition<TId, TItem>` concrete class that implements this interface.  So another way we could have constructed the root node is as follows:
 
 ```
-var def = new EntityDefinition<int, Category>(c => c.CategoryId, EqualityComparer
+var def = new EntityDefinition<int, Category>(c => c.CategoryId, 
+                                              EqualityComparer<int>.Default, 
+                                              EqualityComparer<Category>.Default);
+
+var root = new ReadOnlyEntityTreeNode<int, Category>(def, rootItem);
 ```
+
+Let's now look at the other two properties of the IEntityDefinition<TId, TItem> interface.
 
 Naturally, the property `IdEqualityComparer` provides an `IEqualityComparer<TId>` so the host tree knows how to compare entity ids.  In most cases, an entity id will be a primitive type so the default equality comparer of that type will suffice. However, if the id is a string, an explicit comparer may be required; if the id is a `class` or custom `struct` type, an explicit comparer is required.  This is true even if the core entity implements the `Equals` method because internal comparisons during tree operations always use the comparer specified by the `IEntityDefinition<TItem, TId>` object.
 
