@@ -20,7 +20,7 @@ public interface IEntityDefinition<TId, in TItem>
 
 An object that implements this interface provides essential meta information about the core entity. It is used by the tree and is the backbone of the tree's referential integrity capabilities.
 
->A future version of TreeCollections may allow core entity types to be decorated with custom attributes which could supply this meta info.  However, it was a primary design decision to *not* require core entity objects (or the assembly that contains them) to depend on artifacts of the TreeCollections library. Hence the use of an interface to keep responsibilities well-focused.
+>A future version of TreeCollections may allow core entity types to be decorated with custom attributes which could supply this meta info.  However, it was a primary design decision to *not* require core entity objects (or the assembly that contains them) to depend on artifacts of the TreeCollections library. Hence, the use of an interface to keep responsibilities well-focused.
 
 When the tree node constructor creates an object of this type, it transforms the provided id access function (in this case `c => c.CategoryId`) into the `GetId(Category item)` method of the entity definition object. 
 
