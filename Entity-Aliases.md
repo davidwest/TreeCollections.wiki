@@ -45,7 +45,7 @@ Internally, an alias comparer of type `IEqualityComparer<TItem>` is being made f
 
 There are cases when an entity alias may go beyond just being a single name property, but this will be discussed in a later section.
 
->Note that if an entity does not naturally have the concept of an *alias*, all of this is a non-issue; the alias comparer is an optional parameter in the `EntityDefinition<TId, TItem>` constructor.  In the case where it were not supplied, the `AliasEqualityComparer` property would simply become to the default equality comparer for the type `TItem` (which will be an object reference comparison unless `TItem` overrides the `Equals` method).
+>Note that if an entity does not naturally have the concept of an *alias*, all of this is a non-issue; the alias comparer is an optional parameter in the `EntityDefinition<TId, TItem>` constructor.  In the case where it were not supplied, the `AliasEqualityComparer` property would simply become the default equality comparer for the type `TItem` (which will most likely be an object reference comparison unless `TItem` overrides the `Equals` method).
 
 Now that we understanding about entity definitions and entity aliases, let's turn our attention to referential error detection.
 
