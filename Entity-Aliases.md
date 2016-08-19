@@ -41,7 +41,7 @@ var root = new ReadOnlyEntityTreeNode<int, Category>(def, rootItem);
 ```
 
 The second parameter of the definition constructor is the function that states how to access the entity name.  The last parameter allows us to specify how the type `TName` (in this case `string`) should be compared for equality.
-Internally, an alias comparer of type `IEqualityComparer<TItem>` is being made for us (in this case IEqualityComparer<Category>), so we don't have to go through the hassle of coding this custom comparer class.
+Internally, an alias comparer of type `IEqualityComparer<TItem>` is being made for us (in this case `IEqualityComparer<Category>`), so we don't have to go through the hassle of coding this custom comparer class.
 
 There are cases when an entity alias may go beyond just being a single name property, but this will be discussed in a later section.
 
