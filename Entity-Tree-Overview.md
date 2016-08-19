@@ -1,4 +1,4 @@
-[< Up and Running](https://github.com/davidwest/TreeCollections/wiki/Up-and-Running)
+[< Up & Running](https://github.com/davidwest/TreeCollections/wiki/Up-&-Running)
 
 The rest of the TreeCollections library focuses on the **EntityTreeNode** generic class, specifically its two variations: **MutableEntityTreeNodeBase** and **ReadOnlyEntityTreeNodeBase**. Before diving into examples, let's look at some of the goals and reasoning behind these classes.
 
