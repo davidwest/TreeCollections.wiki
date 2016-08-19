@@ -22,7 +22,8 @@ Getting back to the `IEntityDefinition<TId, TItem>`, the `AliasEqualityComparer`
 Going back to our example, let's see how we could create an entity definition that assumes `Category.Name` to be the sole property that carries the entity alias and that equality tests of these values should be case insensitive.  One approach would be to create a custom comparer class.  Instead, let's jump to an easier solution by introducing a new interface:
 
 ```
-public interface IEntityDefinition<TId, out TName, in TItem> : IEntityDefinition<TId, TItem>
+public interface IEntityDefinition<TId, out TName, in TItem> 
+       : IEntityDefinition<TId, TItem>
 {
     Func<TItem, TName> GetName { get; } 
 }
