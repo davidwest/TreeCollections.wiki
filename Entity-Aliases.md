@@ -49,4 +49,4 @@ There are cases when an entity alias may go beyond just being a single name prop
 
 Now that we understanding about entity definitions and entity aliases, let's turn our attention to referential error detection.
 
-[Error Detection >](#)
+[Error Detection >](https://github.com/davidwest/TreeCollections/wiki/Error-Detection)
