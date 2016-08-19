@@ -6,5 +6,5 @@ Suppose there are two nodes that have the same name but are *not* siblings.  The
 
 Catalog / Sporting Goods / Fishing Gear / **Boots**
 
-Catalog / Apparel / Woman's / **Boots**
+Catalog / Apparel / Woman's / Footwear / **Boots**
 
