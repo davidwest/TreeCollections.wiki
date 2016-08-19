@@ -29,7 +29,7 @@ public interface IEntityDefinition<TId, out TName, in TItem>
 }
 ```
 
-As you can see, this assumes that an entity alias is simply one property (of type `TName`) which *names* the entity; thus, the `GetName` property of this interface is a function that knows how to aquire this property from an entity of type `TItem`.  Along with this, we can use the concrete class **`EntityDefinition<TId, TName, TItem>`** (which derives from the less-specific **`EntityDefinition<TId, TItem>`**) to achieve our goal:
+As you can see, this assumes that an entity alias is simply one property (of type `TName`) which *names* the entity; thus, the `GetName` property of this interface is a function that knows how to aquire this property from an entity of type `TItem`.  Along with this, we can use the concrete class **`EntityDefinition<TId, TName, TItem>`** (which derives from the less-specific **`EntityDefinition<TId, TItem>`** class and implements `IEntityDefinition<TId, TName, TItem>`) to achieve our goal:
 
 ```
 var def = new EntityDefinition<int, string, Category>(c => c.CategoryId,
