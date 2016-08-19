@@ -29,11 +29,25 @@ public interface IEntityDefinition<TId, out TName, in TItem>
 }
 ```
 
-As you can see, this adds the capability of an entity definition to aquire the *name* (of type `TName`) of an entity. 
-Along with this, we can use the concrete class **`EntityDefinition<TId, TName, TItem>`** (which derives from the less-specified **`EntityDefinition<TId, TItem>`**) to achieve our goal:
+As you can see, this assumes that an entity alias is simply one property which *names* the entity; thus, the `GetName` property of this interface is a function that knows how to aquire this property from an entity. 
+Along with this, we can use the concrete class **`EntityDefinition<TId, TName, TItem>`** (which derives from the less-specific **`EntityDefinition<TId, TItem>`**) to achieve our goal:
 
 ```
-START HERE
+var def = new EntityDefinition<int, string, Category>(c => c.CategoryId,
+                                                      c => c.Name, 
+                                                      EqualityComparer<int>.Default, 
+                                                      StringComparer.OrdinalIgnoreCase);
+
+var root = new ReadOnlyEntityTreeNode<int, Category>(def, rootItem);
 ```
+
+The last parameter of the definition constructor allows us to specify a comparer or type `TName` (in this case `string`).
+Internally, an alias comparer of type `IEqualityComparer<TItem>` is being made for us so we don't have to go through the hassle of creating a custom comparer class.
 
 >Note that if an entity does not naturally have the concept of an *alias*, all of this is a non-issue; the alias comparer is an optional parameter in the `EntityDefinition` constructor.  In such a case, the `AliasEqualityComparer` property would simply default to the default equality comparer for the type `TItem` (which will be an object reference comparison unless `TItem` overrides the `Equals` method).
+
+There are cases when an entity alias may go beyond just being a single name property, but this will be discussed in a later section.
+
+Now that we understanding about entity definitions and entity aliases, let's turn our attention to referential integrity error detection.
+
+[Error Detection(#)
