@@ -1,6 +1,6 @@
 [< Creating Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Creating-Your-First-Entity-Tree)
 
-Continuing with our first entity tree (built with nodes of concrete type `ReadonlyEntityTreeNode<int, Category>`), let's take a look at the most common queries we can perform.
+Continuing with our first entity tree (built with nodes of concrete type **`ReadonlyEntityTreeNode<int, Category>`**), let's take a look at the most common queries we can perform.
 
 All examples below assume the variable `root` holds our root node.
 
