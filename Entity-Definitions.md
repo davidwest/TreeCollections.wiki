@@ -34,7 +34,7 @@ var def = new EntityDefinition<int, Category>(c => c.CategoryId,
 var root = new ReadOnlyEntityTreeNode<int, Category>(def, rootItem);
 ```
 
-Let's now look at the remaining two properties of the IEntityDefinition<TId, TItem> interface.
+Let's now look at the remaining two properties of the `IEntityDefinition<TId, TItem>` interface.
 
 Naturally, the property `IdEqualityComparer` provides an `IEqualityComparer<TId>` so the host tree knows how to compare entity ids.  In most cases, an entity id will be a primitive type so the default equality comparer of that type will suffice. However, if the id is a string, an explicit comparer may be required to take case-sensitivity into account. If the id is a `class` or custom `struct` type, an explicit comparer will be required if that type does no define its own `Equals` method. 
 
