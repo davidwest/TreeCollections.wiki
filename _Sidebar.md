@@ -4,4 +4,5 @@
 [Creating Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Creating-Your-First-Entity-Tree)  
 [Basic Querying](https://github.com/davidwest/TreeCollections/wiki/Basic-Querying)  
 [Entity Definitions](https://github.com/davidwest/TreeCollections/wiki/Entity-Definitions)  
-[Entity Aliases](https://github.com/davidwest/TreeCollections/wiki/Entity-Aliases)
+[Entity Aliases](https://github.com/davidwest/TreeCollections/wiki/Entity-Aliases)  
+[Error Detection](https://github.com/davidwest/TreeCollections/wiki/Error-Detection)
