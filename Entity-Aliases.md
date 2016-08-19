@@ -4,6 +4,7 @@ For example:
 
 Suppose there are two nodes that have the same name but are *not* siblings.  Their *name paths* may look something like this:
 
-Catalog / Sporting Goods / Fishing Gear / Boots
-Catalog / Apparel / Woman's / Boots
+Catalog / Sporting Goods / Fishing Gear / **Boots**
+
+Catalog / Apparel / Woman's / **Boots**
 
