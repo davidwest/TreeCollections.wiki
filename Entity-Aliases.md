@@ -1,5 +1,5 @@
 ### The Concept ###
-The concept of an *alias* as it pertains to a tree node is strongly related to the notion of the core entity's *name*.  Compared to an entity's actual id which should be *globally* unique to the entity tree, an entity's alias would be a property or set of properties that could distinguish it among its *siblings* in the tree, usually in a human-readable sense.  This is motivated by, among other things, a fairly common requirement that a node's *name path* be unique.  
+The concept of an *alias* as it pertains to a tree node is strongly related to the notion of the core entity's *name*.  Compared to an entity's actual id which should be *globally* unique to the entity tree, an entity's alias would be a property or set of properties that could distinguish it uniquely among its *siblings* in the tree, usually in a human-readable sense.  This is motivated by, among other things, a fairly common requirement that a node's *name path* be unique.  
 
 For example:
 
