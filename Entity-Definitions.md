@@ -24,7 +24,7 @@ An object that implements this interface provides essential meta information abo
 
 So the tree node constructor we've seen so far creates an object of this type behind the scenes. It transforms the provided id access function (in this case `c => c.CategoryId`) into the `GetId(Category item)` method of the entity definition object. Beyond that, the other two properties, `IdEqualityComparer` and `AliasEqualityComparer`, are set to the default equality comparers for types `TId` and `TItem`, respectively.
 
-As it turns out, there is a built-in `EntityDefinition<TId, TItem>` concrete class that implements this interface.  So another way we could have constructed the root node is as follows:
+As it turns out, there is a built-in **`EntityDefinition<TId, TItem>`** concrete class that implements this interface.  So another way we could have constructed the root node is as follows:
 
 ```
 var def = new EntityDefinition<int, Category>(c => c.CategoryId, 
