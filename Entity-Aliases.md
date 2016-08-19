@@ -17,7 +17,7 @@ Obviously, ambiguity and confusion would ensue. If we hoped to make a natural UR
 
 ### Applying This
 
-Getting back to the `IEntityDefinition<TId, TItem>`, the `AliasEqualityComparer` property instructs the host tree how to compare entities on the basis of their *alias*.  
+Getting back to the `IEntityDefinition<TId, TItem>` interface, the `AliasEqualityComparer` property instructs the host tree how to compare entities on the basis of their *alias*.  
 
 Going back to our example, let's see how we could create an entity definition that assumes `Category.Name` to be the sole property that carries the entity alias and that equality tests of these values should be case insensitive.  One approach would be to create a custom comparer class.  Instead, let's jump to an easier solution by introducing a new interface:
 
