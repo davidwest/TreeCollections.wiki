@@ -18,4 +18,6 @@ Obviously, ambiguity and confusion would ensue. If we hoped to make a URL out of
 
 ### Applying This
 
+START HERE
+
 >Note that if an entity does not naturally have the concept of an *alias*, all of this is a non-issue; the alias comparer is an optional parameter in the `EntityDefinition` constructor.  In such a case, the `AliasComparer` property would simply default to the default equality comparer for the type `TItem` (which will be an object reference comparison unless `TItem` overrides the `Equals` method).
