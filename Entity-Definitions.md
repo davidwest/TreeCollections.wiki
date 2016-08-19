@@ -40,6 +40,6 @@ Naturally, the property `IdEqualityComparer` provides an `IEqualityComparer<TId>
 
 An explanation of the the `AliasEqualityComparer` property is a bit more involved and is the subject of the next section.
 
-[Entity Aliases >](#)
+[Entity Aliases >](https://github.com/davidwest/TreeCollections/wiki/Entity-Aliases)
 
 
