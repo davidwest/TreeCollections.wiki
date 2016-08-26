@@ -1,4 +1,4 @@
-[< Basic Querying](https://github.com/davidwest/TreeCollections/wiki/Basic-Querying)
+[[< Basic Querying|Basic Querying]]
 
 If you recall from the section [Creating Your First Entity Tree](#), we constructed the root node as follows:
 ```
@@ -40,6 +40,6 @@ Naturally, the property `IdEqualityComparer` provides an `IEqualityComparer<TId>
 
 An explanation of the the `AliasEqualityComparer` property is a bit more involved and is the subject of the next section.
 
-[Entity Aliases >](https://github.com/davidwest/TreeCollections/wiki/Entity-Aliases)
+[[Entity Aliases >|Entity Aliases]]
 
 
