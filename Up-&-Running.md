@@ -1,4 +1,4 @@
-[<Home](https://github.com/davidwest/TreeCollections/wiki)
+[[< Home]|Home]
 
 ##SerialTreeNode
 
@@ -89,4 +89,4 @@ CategoryDataNode deserialized JsonConvert.DeserializeObject<CategoryDataNode>(js
 ###Summary
 The **SerialTreeNode** class is a great choice for simple, data-centric hierarchies where only basic query operations are needed.
 
-[Entity Tree Overview >](https://github.com/davidwest/TreeCollections/wiki/Entity-Tree-Overview)
+[[Entity Tree Overview >|Entity Tree Overview]]
