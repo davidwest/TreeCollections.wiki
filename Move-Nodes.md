@@ -1,4 +1,4 @@
-[[< Add New Node|Add New Node]]
+[[< Add New Nodes|Add New Nodes]]
 
 ### Move Current Node To Another Parent ###
 ```
@@ -29,4 +29,4 @@ public virtual void IncrementSiblingPosition()
 public virtual void DecrementSiblingPosition()
 ```
 
-[[Detach Node >|Detach Node]]
+[[Detach & Add Nodes >|Detach & Add Nodes]]
