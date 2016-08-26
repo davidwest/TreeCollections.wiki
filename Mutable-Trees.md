@@ -12,24 +12,42 @@ var root = new MutableEntityTreeNode<int, Category>(c => c.CategoryId, rootItem)
 root.Build(dataRoot, dataNode => new Category(dataNode.Id, dataNode.Name);
 ```
 
-Here are signatures of the primary `public` members that all mutable entity tree nodes share: 
+### Operations Overview ###
+Here are all major operations that can be used to modify an entity tree.  Signatures of the primary `public` members corresponding to these operations are shown: 
 
+####[Add New Node >](#)####
 ```
 public virtual TNode AddChild(TItem item, int? insertIndex = null)
 public virtual TNode AddAtAdjacentPosition(TItem item, Adjacency adjacency)
+```
 
-public virtual void Detach()
-
-public virtual void AttachChild(TNode node, int? insertionIndex = null)
-public virtual void AttachAtAdjacentPosition(TNode node, Adjacency adjacency)
-
+####[Move Node >](#)####
+```
 public virtual void MoveToParent(TId parentId, int? insertIndex = null)
 public virtual void MoveToAdjacentPosition(TId targetId, Adjacency adjacency)
 public virtual void IncrementSiblingPosition()
 public virtual void DecrementSiblingPosition()
+```
 
+####[Detach Node >](#)####
+```
+public virtual void Detach()
+public virtual void DetachWhere(Func<TNode, bool> satisfiesCondition)
+public virtual void DetachChildren()
+```
+
+####[Attach Node >](#)####
+```
+public virtual void AttachChild(TNode node, int? insertionIndex = null)
+public virtual void AttachAtAdjacentPosition(TNode node, Adjacency adjacency)
+```
+
+####[Ordering Children >](#)####
+```
 public virtual void OrderChildrenAscending<TOrderKey>(Func<TItem, TOrderKey> selectKey)
 public virtual void OrderChildrenDescending<TOrderKey>(Func<TItem, TOrderKey> selectKey)
 public virtual void OrderChildren(IComparer<TItem> itemComparer)
 public virtual void OrderChildren(params TId[] preferredOrder)
 ```
+
+[Add New Node >](#)
