@@ -2,5 +2,5 @@
 
 Let's create our first mutable tree with the built-in concrete class **`IMutableEntityTreeNode<TId, TItem>`**.
 
-Initial population of this tree will be similar to how we did it in [Your First Entity Tree](#):
+Construction and initial population of this tree will be similar to how we did it in [Your First Entity Tree](#):
 
