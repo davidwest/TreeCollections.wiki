@@ -20,9 +20,7 @@ In this constructor (and all subsequent node constructors we'll discuss) there's
 
 Example:
 
-```
-var opt = ErrorCheckOptions.SiblingAliasDuplicates | ErrorCheckOptions.CyclicIdDuplicates;
-```
+`var opt = ErrorCheckOptions.SiblingAliasDuplicates | ErrorCheckOptions.CyclicIdDuplicates;`
 
 The default is...TO BE CONTINUED
  
