@@ -13,3 +13,4 @@ This tutorial is a work in progress.  More is being added regularly.
 
 **[[Mutable Trees]]**  
 [[Add New Node]]  
+[[Move Node]]
