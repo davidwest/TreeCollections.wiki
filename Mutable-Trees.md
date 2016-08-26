@@ -21,7 +21,7 @@ public virtual TNode AddChild(TItem item, int? insertIndex = null)
 public virtual TNode AddAtAdjacentPosition(TItem item, Adjacency adjacency)
 ```
 
-####[[Move Nodes >]]####
+####[[Move Nodes >|Move Nodes]]####
 ```
 public virtual void MoveToParent(TId parentId, int? insertIndex = null)
 public virtual void MoveToAdjacentPosition(TId targetId, Adjacency adjacency)
