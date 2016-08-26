@@ -22,7 +22,7 @@ void MoveToPositionBefore(TId targetId)
 void MoveToPositionAfter(TId targetId)
 ```
 
-There are two additional methods that can make certain use cases even easier:
+There are two additional methods that can make cases where a node only has to move among its current siblings even easier:
 
 ```
 public virtual void IncrementSiblingPosition()
