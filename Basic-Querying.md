@@ -1,4 +1,4 @@
-[< Creating Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Creating-Your-First-Entity-Tree)
+[[< Creating Your First Entity Tree|Creating Your First Entity Tree]]
 
 Continuing with our first entity tree (built with nodes of concrete type **`ReadonlyEntityTreeNode<int, Category>`**), let's take a look at the most common queries we can perform.
 
@@ -78,4 +78,4 @@ bool isAncestor = current.IsAncestorOf(root[15]);
 bool isSibling = current.IsSiblingOf(root[12]);
 ``` 
 
-[Entity Definitions >](https://github.com/davidwest/TreeCollections/wiki/Entity-Definitions)
+[[Entity Definitions >|Entity Definitions]]
