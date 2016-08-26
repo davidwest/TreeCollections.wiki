@@ -23,4 +23,4 @@ public TNode AddAtPositionBefore(TItem item)
 public TNode AddAtPositionAfter(TItem item)
 ```
 
-[[Move Node >|Move Node]]
+[[Move Nodes >|Move Nodes]]
