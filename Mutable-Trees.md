@@ -15,7 +15,7 @@ root.Build(dataRoot, dataNode => new Category(dataNode.Id, dataNode.Name);
 ```
 
 ### Operations Overview ###
-Here are all major operations that can be used to modify a tree composed of **`MutableEntityTreeNode<TNode, TId, TItem>`** elements.  Signatures of the primary `public` members of this node type corresponding to these operations are shown: 
+Here are all major operations that can be used to modify any tree composed of `MutableEntityTreeNode<TNode, TId, TItem>` elements.  Signatures of the primary `public` members of this node type corresponding to these operations are shown: 
 
 ####[[Add New Nodes >|Add New Nodes]]####
 ```
