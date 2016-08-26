@@ -1,6 +1,6 @@
 [[< Entity Tree Overview|Entity Tree Overview]]
 
-Let's jump right into creating an entity tree.  Our example will use the default **`ReadOnlyEntityTreeNode<TId, TItem>`** class. To populate this tree, we'll use our previously-defined "data" tree as the source. Recall, this is composed of our custom `CategoryDataNode` objects.
+Let's jump right into creating an entity tree.  Our example will use the built-in concrete **`ReadOnlyEntityTreeNode<TId, TItem>`** class. To populate this tree, we'll use our previously-defined "data" tree as the source. Recall, this is composed of our custom `CategoryDataNode` objects.
 
 First, let's define a core entity type. 
 
