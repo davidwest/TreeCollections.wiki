@@ -9,5 +9,5 @@ This is a work in progress.  More is being added regularly.
 [Entity Definitions](https://github.com/davidwest/TreeCollections/wiki/Entity-Definitions)  
 [Entity Aliases](https://github.com/davidwest/TreeCollections/wiki/Entity-Aliases)  
 [Error Detection](https://github.com/davidwest/TreeCollections/wiki/Error-Detection)  
-[Mutable Trees](https://github.com/davidwest/TreeCollections/wiki/Mutable-Trees) 
+[Mutable Trees](https://github.com/davidwest/TreeCollections/wiki/Mutable-Trees)  
 [Add New Node](https://github.com/davidwest/TreeCollections/wiki/Add-New-Node) 
