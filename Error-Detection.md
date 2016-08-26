@@ -21,8 +21,8 @@ In this constructor (and all subsequent node constructors we'll discuss) there's
 Example:
 
 ```
-var opt = 
-ErrorCheckOptions.SiblingAliasDuplicates | ErrorCheckOptions.CyclicIdDuplicates;
+var opt = ErrorCheckOptions.SiblingAliasDuplicates | 
+          ErrorCheckOptions.CyclicIdDuplicates;
 ```
 
 The default value is a combination of all but the last flag and is named `Default`. 
