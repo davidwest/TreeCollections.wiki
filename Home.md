@@ -12,5 +12,5 @@ This tutorial is a work in progress.  More is being added regularly.
 [[Error Detection]]
 
 **[[Mutable Trees]]**  
-[[Add New Node]]  
-[[Move Node]]
+[[Add New Nodes]]  
+[[Move Nodes]]
