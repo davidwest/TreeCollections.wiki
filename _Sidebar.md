@@ -10,5 +10,5 @@
 [[Error Detection]]
 
 **[[Mutable Trees]]**  
-[[Add New Node]]  
-[[Move Node]]
+[[Add New Nodes]]  
+[[Move Nodes]]
