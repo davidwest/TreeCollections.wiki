@@ -4,11 +4,9 @@
 
 Recall from the section [Creating Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Creating-Your-First-Entity-Tree) how we created the root node:
 
-```
-var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId, rootItem);
-```
+`var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId, rootItem);`
 
-In this constructor (and all subsequent node constructors we'll discuss) there's a third, optional parameter that we haven't discussed until now.  It's an `enum` of type `ErrorCheckOptions`, and it lets us define what errors will be detected as the tree is being built (and for mutable trees, when it is being modified). 
+In this constructor (and all subsequent node constructors we'll discuss) there's a third, optional parameter that we haven't mentioned until now.  It's an `enum` of type `ErrorCheckOptions`, and it lets us define what errors will be detected as the tree is being built (and for mutable trees, when it is being modified). 
 
 `ErrorCheckOptions` elements are flags and can be combined to form a complex specification. The flags are as follows:
 
@@ -22,8 +20,15 @@ Example:
 
 `var opt = ErrorCheckOptions.SiblingAliasDuplicates | ErrorCheckOptions.CyclicIdDuplicates;`
 
-The default is...TO BE CONTINUED
- 
+The default value is a combination of all but the last flag and is named `Default`. 
+
+So to re-write our tree node constructor with the default `ErrorCheckOption` made explicit, we would have:
+
+`var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId, rootItem, ErrorCheckOptions.Default);`
+
+
+>Error detection with the `TreeScopeDuplicates` flag set causes a *slightly* less performant tree build because an internal hash map has to be maintained. 
+
 ### Assessing Errors
 
 IN PROGRESS
