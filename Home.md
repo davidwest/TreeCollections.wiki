@@ -1,6 +1,6 @@
 ##TreeCollections Tutorial
 
-This is a work in progress.  More is being added regularly.
+This tutorial is a work in progress.  More is being added regularly.
 
 [Up & Running](https://github.com/davidwest/TreeCollections/wiki/Up-&-Running)  
 [Entity Tree Overview](https://github.com/davidwest/TreeCollections/wiki/Entity-Tree-Overview)  
