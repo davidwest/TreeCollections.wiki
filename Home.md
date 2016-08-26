@@ -2,12 +2,14 @@
 
 This tutorial is a work in progress.  More is being added regularly.
 
-[[Up & Running]]  
-[[Entity Tree Overview]]  
+**[[Up & Running]]**
+
+**[[Entity Tree Overview]]**  
 [[Creating Your First Entity Tree]]  
 [[Basic Querying]]  
 [[Entity Definitions]]  
 [[Entity Aliases]]  
-[[Error Detection]]  
-[[Mutable Trees]]  
+[[Error Detection]]
+
+**[[Mutable Trees]]**  
 [[Add New Node]]  
