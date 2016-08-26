@@ -15,7 +15,7 @@ root.Build(dataRoot, dataNode => new Category(dataNode.Id, dataNode.Name);
 ### Operations Overview ###
 Here are all major operations that can be used to modify an entity tree.  Signatures of the primary `public` members corresponding to these operations are shown: 
 
-####[Add New Node >](#)####
+####[Add New Node >](https://github.com/davidwest/TreeCollections/wiki/Add-New-Node)####
 ```
 public virtual TNode AddChild(TItem item, int? insertIndex = null)
 public virtual TNode AddAtAdjacentPosition(TItem item, Adjacency adjacency)
@@ -50,4 +50,4 @@ public virtual void OrderChildren(IComparer<TItem> itemComparer)
 public virtual void OrderChildren(params TId[] preferredOrder)
 ```
 
-[Add New Node >](#)
+[Add New Node >](https://github.com/davidwest/TreeCollections/wiki/Add-New-Node)
