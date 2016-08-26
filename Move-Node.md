@@ -1,3 +1,3 @@
-[[< Add Node|Add Node]]
+[[< Add New Node|Add New Node]]
 
 IN PROGRESS
