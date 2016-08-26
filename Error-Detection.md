@@ -16,7 +16,7 @@ In this constructor (and all subsequent node constructors we'll discuss) there's
 - `CyclicIdDuplicates` : detect cycles based on entity id
 - `SiblingIdDuplicates` : detect duplicate sibling ids
 - `SiblingAliasDuplicates` : detect duplicate sibling alias
-- `TreeScopeDuplicates` : detect duplicate ids across entire tree
+- `TreeScopeDuplicates` : detect duplicate ids across the entire tree
 
 Example:
 
@@ -36,7 +36,7 @@ var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId,
 ```
 
 
->Error detection with the `TreeScopeDuplicates` flag set causes a *slightly* less performant tree build because an internal hash map has to be maintained. 
+>Error detection with the `TreeScopeDuplicates` flag set causes a *slightly* less performant tree build because an internal hash map has to be maintained but is negligible for trees on the order of several thousand nodes.
 
 ### Assessing Errors
 
