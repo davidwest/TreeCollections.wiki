@@ -15,13 +15,13 @@ root.Build(dataRoot, dataNode => new Category(dataNode.Id, dataNode.Name);
 ### Operations Overview ###
 Here are all major operations that can modify a tree composed of **`MutableEntityTreeNode`** elements.  Signatures of the primary `public` members of this node type corresponding to these operations are shown: 
 
-####[[Add New Node >|Add New Node]]####
+####[[Add New Nodes >|Add New Nodes]]####
 ```
 public virtual TNode AddChild(TItem item, int? insertIndex = null)
 public virtual TNode AddAtAdjacentPosition(TItem item, Adjacency adjacency)
 ```
 
-####[Move Node >](#)####
+####[[Move Nodes >]]####
 ```
 public virtual void MoveToParent(TId parentId, int? insertIndex = null)
 public virtual void MoveToAdjacentPosition(TId targetId, Adjacency adjacency)
@@ -29,20 +29,20 @@ public virtual void IncrementSiblingPosition()
 public virtual void DecrementSiblingPosition()
 ```
 
-####[Detach Node >](#)####
+####[[Detach Nodes >|Detach & Attach Nodes]]####
 ```
 public virtual void Detach()
 public virtual void DetachWhere(Func<TNode, bool> satisfiesCondition)
 public virtual void DetachChildren()
 ```
 
-####[Attach Node >](#)####
+####[[Attach Nodes >|Detach & Attach Nodes]]####
 ```
 public virtual void AttachChild(TNode node, int? insertionIndex = null)
 public virtual void AttachAtAdjacentPosition(TNode node, Adjacency adjacency)
 ```
 
-####[Ordering Children >](#)####
+####[[Ordering Children >]]####
 ```
 public virtual void OrderChildrenAscending<TOrderKey>(Func<TItem, TOrderKey> selectKey)
 public virtual void OrderChildrenDescending<TOrderKey>(Func<TItem, TOrderKey> selectKey)
@@ -50,4 +50,4 @@ public virtual void OrderChildren(IComparer<TItem> itemComparer)
 public virtual void OrderChildren(params TId[] preferredOrder)
 ```
 
-[[Add New Node >|Add New Node]]
+[[Add New Nodes >|Add New Nodes]]
