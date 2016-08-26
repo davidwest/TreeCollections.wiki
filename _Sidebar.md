@@ -11,5 +11,5 @@
 
 **[[Mutable Trees]]**  
 [[Add New Nodes]]  
-[[Move Nodes]]
+[[Move Nodes]]  
 [[Detach & Attach Nodes]]
