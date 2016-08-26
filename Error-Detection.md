@@ -48,8 +48,10 @@ A tree node's `Error` property indicates what error, if any, exists.  This prope
 - `SiblingAliasDuplicate`
 - `TreeScopeIdDuplicate` 
 
-Example:
+To find all nodes in a tree with an error, we could do the following:
 
 ```
 var errorNodes = root.Where(n => n.Error != IdentityError.None);
 ```
+
+[Mutable Trees](#)
