@@ -36,7 +36,7 @@ This is made possible by the fact that the tree knows (thanks to our root node c
 
 ### General LINQ Operations
 
-As demonstrated earlier in the [Entity Tree Overview](https://github.com/davidwest/TreeCollections/wiki/Entity-Tree-Overview), we can invoke any LINQ operation directly on a single node in the tree to return an enumerable sequence of nodes. By default, the enumerator will begin with the given node and continue with descendant nodes in pre-order (depth-first) traversal order.
+As demonstrated earlier in the [[Entity Tree Overview]], we can invoke any LINQ operation directly on a single node in the tree to return an enumerable sequence of nodes. By default, the enumerator will begin with the given node and continue with descendant nodes in pre-order (depth-first) traversal order.
 
 For example, to select all entity ids in pre-order traversal:
 
