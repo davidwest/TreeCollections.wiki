@@ -2,5 +2,34 @@
 
 Let's create our first mutable tree with the built-in concrete class **`MutableEntityTreeNode<TId, TItem>`**.
 
-Construction and initial population of this tree will be identical to how it was demonstrated in the section [Creating Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Creating-Your-First-Entity-Tree):
+Construction and initial population of this tree will be identical to how it was shown in the section [Creating Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Creating-Your-First-Entity-Tree) (with our source data tree coming from the section [Up & Running](https://github.com/davidwest/TreeCollections/wiki/Up-&-Running).
 
+```
+var rootItem = new Category(dataRoot.Id, dataRoot.Name);
+
+var root = new MutableEntityTreeNode<int, Category>(c => c.CategoryId, rootItem);
+
+root.Build(dataRoot, dataNode => new Category(dataNode.Id, dataNode.Name);
+```
+
+Here are signatures of the primary `public` members that all mutable entity tree nodes share: 
+
+```
+public virtual TNode AddChild(TItem item, int? insertIndex = null)
+public virtual TNode AddAtAdjacentPosition(TItem item, Adjacency adjacency)
+
+public virtual void Detach()
+
+public virtual void AttachChild(TNode node, int? insertionIndex = null)
+public virtual void AttachAtAdjacentPosition(TNode node, Adjacency adjacency)
+
+public virtual void MoveToParent(TId parentId, int? insertIndex = null)
+public virtual void MoveToAdjacentPosition(TId targetId, Adjacency adjacency)
+public virtual void IncrementSiblingPosition()
+public virtual void DecrementSiblingPosition()
+
+public virtual void OrderChildrenAscending<TOrderKey>(Func<TItem, TOrderKey> selectKey)
+public virtual void OrderChildrenDescending<TOrderKey>(Func<TItem, TOrderKey> selectKey)
+public virtual void OrderChildren(IComparer<TItem> itemComparer)
+public virtual void OrderChildren(params TId[] preferredOrder)
+```
