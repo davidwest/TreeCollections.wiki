@@ -2,7 +2,7 @@
 
 ### Detection Options 
 
-Recall from the section [Creating Your First Entity Tree](https://github.com/davidwest/TreeCollections/wiki/Creating-Your-First-Entity-Tree) how we created the root node:
+Recall from the section [[Creating Your First Entity Tree]] how we created the root node:
 
 ```
 var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId, rootItem);
