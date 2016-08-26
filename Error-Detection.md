@@ -1,4 +1,4 @@
-[< Entity Aliases](https://github.com/davidwest/TreeCollections/wiki/Entity-Aliases)
+[[< Entity Aliases|Entity Aliases]]
 
 ### Detection Options 
 
@@ -63,4 +63,4 @@ var errorNodes =
     .ToLookup(n => n.Parent.Id)
 ```
 
-[Mutable Trees >](https://github.com/davidwest/TreeCollections/wiki/Mutable-Trees)
+[[Mutable Trees >|Mutable Trees]]
