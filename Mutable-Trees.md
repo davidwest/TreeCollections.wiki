@@ -2,7 +2,7 @@
 
 ### Creation ###
 
-All mutable tree nodes share the `MutableEntityTreeNode<TNode, TId, TItem>` base class. To keep things simple, for now, let's create our first mutable tree with the built-in concrete class **`MutableEntityTreeNode<TId, TItem>`**.
+All mutable tree nodes share the `MutableEntityTreeNode<TNode, TId, TItem>` base class. To keep things simple for now, let's create our first mutable tree with the built-in concrete class **`MutableEntityTreeNode<TId, TItem>`**.
 
 Construction and initial population of this tree will be identical to how it was shown in the section [[Creating Your First Entity Tree]] (with our source data tree coming from the section [[Up & Running]]).
 
