@@ -1,1 +1,1 @@
-[< Error Detection](#)
+[< Error Detection](https://github.com/davidwest/TreeCollections/wiki/Error-Detection)
