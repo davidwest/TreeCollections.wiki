@@ -40,4 +40,16 @@ var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId,
 
 ### Assessing Errors
 
-IN PROGRESS
+A tree node's `Error` property indicates what error, if any, exists.  This property is an `enum` of type `IdentityError` and corresponds closely to `ErrorCheckOptions` with the following flags:
+
+- `None`
+- `CyclicIdDuplicate`
+- `SiblingIdDuplicate`
+- `SiblingAliasDuplicate`
+- `TreeScopeIdDuplicate` 
+
+Example:
+
+```
+var errorNodes = root.Where(n => n.Error != IdentityError.None);
+```
