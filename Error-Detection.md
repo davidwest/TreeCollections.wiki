@@ -27,8 +27,9 @@ The default value is a combination of all but the last flag and is named `Defaul
 So to re-write our tree node constructor with the default `ErrorCheckOption` made explicit, we would have:
 
 ```
-var root = 
-new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId, rootItem, ErrorCheckOptions.Default);
+var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId, 
+                                                     rootItem, 
+                                                     ErrorCheckOptions.Default);
 ```
 
 
