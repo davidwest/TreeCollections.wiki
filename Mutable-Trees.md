@@ -2,7 +2,7 @@
 
 Let's create our first mutable tree with the built-in concrete class **`MutableEntityTreeNode<TId, TItem>`**.
 
-Construction and initial population of this tree will be identical to how it was shown in the section [[Creating Your First Entity Tree]] (with our source data tree coming from the section [[Up & Running]].
+Construction and initial population of this tree will be identical to how it was shown in the section [[Creating Your First Entity Tree]] (with our source data tree coming from the section [[Up & Running]]).
 
 ```
 var rootItem = new Category(dataRoot.Id, dataRoot.Name);
