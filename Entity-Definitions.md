@@ -1,6 +1,6 @@
 [[< Basic Querying|Basic Querying]]
 
-If you recall from the section [Creating Your First Entity Tree](#), we constructed the root node as follows:
+If you recall from the section [[Creating Your First Entity Tree]], we constructed the root node as follows:
 ```
 var root = new ReadOnlyEntityTreeNode<int, Category>(c => c.CategoryId, rootItem);
 ```
