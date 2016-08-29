@@ -44,7 +44,7 @@ public virtual void AttachChild(TNode node, int? insertionIndex = null)
 public virtual void AttachAtAdjacentPosition(TNode node, Adjacency adjacency)
 ```
 
-####[[Reorder Children >]]####
+####[[Reorder Children >|Reorder Children]]####
 ```
 public virtual void OrderChildrenAscending<TOrderKey>(Func<TItem, TOrderKey> selectKey)
 public virtual void OrderChildrenDescending<TOrderKey>(Func<TItem, TOrderKey> selectKey)
