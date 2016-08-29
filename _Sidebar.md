@@ -14,3 +14,5 @@
 [[Move Nodes]]  
 [[Detach & Attach Nodes]]  
 [[Reorder Children]]
+
+**[[Custom Node Classes]]**
