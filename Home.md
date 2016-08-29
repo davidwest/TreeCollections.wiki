@@ -14,4 +14,5 @@ This tutorial is a work in progress.  More is being added regularly.
 **[[Mutable Trees]]**  
 [[Add New Nodes]]  
 [[Move Nodes]]  
-[[Detach & Attach Nodes]]
+[[Detach & Attach Nodes]]  
+[[Reorder Children]]
