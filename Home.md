@@ -16,3 +16,5 @@ This tutorial is a work in progress.  More is being added regularly.
 [[Move Nodes]]  
 [[Detach & Attach Nodes]]  
 [[Reorder Children]]
+
+**[[Custom Node Classes]]**
