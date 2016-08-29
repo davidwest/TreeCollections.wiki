@@ -29,4 +29,4 @@ public virtual void IncrementSiblingPosition()
 public virtual void DecrementSiblingPosition()
 ```
 
-[[Detach & Add Nodes >|Detach & Add Nodes]]
+[[Detach & Attach Nodes >|Detach & Attach Nodes]]
