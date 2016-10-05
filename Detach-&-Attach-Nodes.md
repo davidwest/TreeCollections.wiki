@@ -23,3 +23,5 @@ Unlike `Add` operations, these methods allow _existing_ nodes to be spliced into
 >**IMPORTANT**
 
 The source node being attached to a destination tree must hold a reference to the **identical `IEntityDefinition<TId, TItem>` instance**.  If you have two or more trees that were created independently of each other and you plan on splicing them, it is recommended to make a singleton `IEntityDefinition<TId, TItem>` instance that their root node constructors can share.  A node that is detached from a tree already holds a reference to the same `IEntityDefinition<TId, TItem>` object as the tree and can be spliced back into that same tree without any concern.
+
+[[Reorder Children >|Reorder Children]]
