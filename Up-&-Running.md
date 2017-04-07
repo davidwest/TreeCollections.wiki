@@ -77,7 +77,7 @@ Console.WriteLine(tree.ToString(n => $"{n.CategoryId} {n.Name}"));
 
 Note the similarity to standard LINQ operators in several of the examples.  This is just coincidental; **SerialTreeNode** does not actually expose an enumerator. However, all other node types in the TreeCollections library do expose an enumerator and are fully LINQ-capable.
 
-###Serialization/De-serialization
+### Serialization/De-serialization
 Trees made using the **SerialTreeNode** class can be easily serialized and de-serialized.
 
 For example, JSON conversions are straightforward using the popular [Newtonsoft JSON library](http://www.newtonsoft.com/json):
@@ -86,7 +86,7 @@ string json = JsonConvert.SerializeObject(root);
 CategoryDataNode deserialized JsonConvert.DeserializeObject<CategoryDataNode>(json);
 ```
             
-###Summary
+### Summary
 The **SerialTreeNode** class is a great choice for simple, data-centric hierarchies where only basic query operations are needed.
 
 [[Entity Tree Overview >|Entity Tree Overview]]
