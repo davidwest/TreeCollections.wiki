@@ -12,8 +12,8 @@ public class CategoryDataNode : SerialTreeNode<CategoryDataNode>
 	public CategoryDataNode() { }
 
 	public CategoryDataNode(long categoryId, 
-							string name, 
-							params CategoryDataNode[] children) 
+				string name, 
+				params CategoryDataNode[] children) 
 		: base(children)
 	{
 		CategoryId = categoryId;
